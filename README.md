@@ -58,6 +58,6 @@ Multi-asset and time-series CV
 
 License
 
-MIT (change as you prefer)
+MIT 
 
 Tags: machine-learning backtesting stocks yfinance scikit-learn time-series precision-recall
